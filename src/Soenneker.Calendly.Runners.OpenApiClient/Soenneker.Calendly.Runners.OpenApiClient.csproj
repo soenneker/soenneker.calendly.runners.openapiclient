@@ -29,6 +29,6 @@
         <PackageReference Include="Soenneker.Managers.Runners" Version="11.0.2853" />
         <PackageReference Include="Soenneker.OpenApi.Fixer" Version="11.0.488" />
         <PackageReference Include="Soenneker.Stoplight.OpenApiBundler" Version="11.0.261" />
-        <PackageReference Include="Soenneker.Utils.Yaml" Version="11.0.301" />
+        <PackageReference Include="Soenneker.Utils.Yaml" Version="11.0.302" />
     </ItemGroup>
 </Project>
