@@ -28,7 +28,7 @@
         <PackageReference Include="Soenneker.Kiota.Util" Version="11.0.238" />
         <PackageReference Include="Soenneker.Managers.Runners" Version="11.0.2868" />
         <PackageReference Include="Soenneker.OpenApi.Fixer" Version="11.0.496" />
-        <PackageReference Include="Soenneker.Stoplight.OpenApiBundler" Version="11.0.269" />
+        <PackageReference Include="Soenneker.Stoplight.OpenApiBundler" Version="11.0.271" />
         <PackageReference Include="Soenneker.Utils.Yaml" Version="11.0.307" />
     </ItemGroup>
 </Project>
